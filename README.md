@@ -1,6 +1,8 @@
 # flaky-playwright-lab
 
-Three classic flaky Playwright patterns, a way to reproduce them on your laptop, and the fix for each.
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor%20on%20GitHub-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JankoD84)
+
+A hands-on demo repository showing three classic flaky Playwright patterns, a way to reproduce them on your laptop, and the fix for each.
 
 Every test in `tests/flaky/` **passes most of the time on a single run** and **fails under repeated, parallel runs**, which is exactly how flaky tests behave in CI. The same checks in `tests/fixed/` stay green no matter how often you run them.
 
@@ -57,5 +59,24 @@ Built by **Ján Ďuriš**, QA Automation Engineer (Playwright, Python, CI/CD). I
 
 - Articles: [A Green Pipeline Is Not a Release Decision](https://coderlegion.com/35947/a-green-pipeline-is-not-a-release-decision)
 - Flaky tests or CI you can't trust? Find me on [Upwork](https://www.upwork.com/freelancers/~0198692795e824559b) or [LinkedIn](https://www.linkedin.com/in/jduris).
+
+## Support this project
+
+If this project saves you time or helps improve your engineering workflows, consider supporting its continued development.
+
+Your sponsorship helps fund:
+
+- Open-source project maintenance and improvements.
+- Documentation, testing, and reliability.
+- Development infrastructure and equipment.
+- New features and independent technical research.
+
+Both monthly and one-time sponsorships are available.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/JankoD84) · [Learn more about my sponsorship campaign](https://janduris.vercel.app/sponsors)
+
+Financial sponsorship is entirely optional. Bug reports, feedback, contributions, and sharing the project are also valuable ways to support this work.
+
+Thank you for supporting independent open-source development.
 
 MIT License.
